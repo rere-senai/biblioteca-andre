@@ -1,0 +1,9 @@
+{
+  "name": "sistema-gerenciamento-biblioteca",
+  "version": "1.0.0",
+  "description": "Sistema escolar de gerenciamento de biblioteca usando JavaScript e POO.",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
